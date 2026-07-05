@@ -39,7 +39,7 @@ const getGroupAdmins = (participants) => {
 
 // Utilitary function: deletes auth folder.
 // Why?: When connection is fully lost, user has to manually delete auth folder to login again..
-async function deleteAuthFolder(callback){
+async function deleteAuthFolder(){
     const folder = path.join(process.cwd(), 'src', 'auth');
 
     if(!fss.existsSync(folder)){
