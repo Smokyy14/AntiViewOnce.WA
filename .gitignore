@@ -4,4 +4,6 @@ package-lock.json
 data.json
 upload.js
 *.zip
+lid2PN.js
+.gitignore
 indexUP.js
