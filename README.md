@@ -1,7 +1,9 @@
-# Baileys va a morir. Bot insostenible.
-# Baileys is going to die. Unsustainable bot.
+## Baileys va a morir. Bot insostenible.
+## Baileys is going to die. Unsustainable bot.
 
-## Revelar fotos de unica vez en WhatsApp.
+---
+
+# Revelar fotos de unica vez en WhatsApp.
 
 ### ¿Alguna vez te quisiste guardar alguna foto que te envian?
 Ya sea algo privado o simplemente una foto de sus actividades, ahora puedes usando este bot de WhatsApp.
